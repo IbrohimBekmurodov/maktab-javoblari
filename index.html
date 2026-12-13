@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maktab Javoblari — BSB va CHSB, reklamasiz</title>
+  <meta name="description" content="BSB va CHSB javoblari, yechimlari va variantlari. Reklamasiz, tez va chiroyli ko'rinishda.">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { }
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"></path>
+            <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Maktab Javoblari</span>
+          <span class="brand-sub">BSB · CHSB · reklamasiz</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Asosiy">
+        <a href="#/" data-nav="home">Bosh sahifa</a>
+        <a href="#/type/chsb" data-nav="chsb" class="hide-sm">CHSB</a>
+        <a href="#/type/bsb" data-nav="bsb" class="hide-sm">BSB</a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Mavzuni almashtirish">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app">
+    <noscript>
+      <div class="wrap" style="padding:40px 0">
+        <div class="empty"><b>JavaScript o'chirilgan</b>
+          Saytni ko'rish uchun brauzerda JavaScript'ni yoqing.</div>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div>
+        <b>Maktab Javoblari</b>
+        <p>Mustaqil, reklamasiz loyiha. Materiallar <a href="https://www.test-uz.ru/soch_uz.php" target="_blank" rel="noopener">test-uz.ru</a> saytidan avtomatik olinadi va faqat shaxsiy foydalanish uchun ko'rsatiladi.</p>
+        <p>Savol va yechimlar mualliflik huquqi manba saytga tegishli. Xatolik topsangiz, manba sayt orqali xabar bering.</p>
+      </div>
+      <div>
+        <p>Oxirgi yangilanish: <b data-build-date>—</b></p>
+        <p><a href="https://www.test-uz.ru/soch_uz.php" target="_blank" rel="noopener">Manba: test-uz.ru</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Rasmni ko'rish">
+    <button class="lightbox-close" type="button" aria-label="Yopish">×</button>
+    <img alt="">
+  </div>
+
+  <script src="version.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
